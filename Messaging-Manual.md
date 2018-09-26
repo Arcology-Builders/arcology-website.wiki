@@ -3,6 +3,9 @@ Airbnb Messaging Manual
 
 Everything below is subject to change. Please feel free to add and modify as we learn more and grow.
 
+Twice-Daily Checklist
+==================
+
 Every day twice a day (ideally 12 hours apart), check the messages for
 
 * Questions that are easily answerable.
