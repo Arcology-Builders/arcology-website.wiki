@@ -5,5 +5,6 @@ Arcology is a sustainable, autonomous, community home in New York City that is a
 
 # Links
 
-[Operations Manual](OperationsManual) for captains and workers in the current Arcology.
-[Shopping List](ShoppingList) furnishings, supplies, and furniture orders, for quick replacements and resupplies in the future.
+* [Operations Manual](OperationsManual) for captains and workers in the current Arcology.
+* [Shopping List](ShoppingList) furnishings, supplies, and furniture orders, for quick replacements and resupplies in the future.
+* [Mealprep](Meal Prep) 
