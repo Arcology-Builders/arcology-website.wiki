@@ -16,7 +16,8 @@ This manual condenses all necessary information in one place.
 
 # Other Checklists
 
-[Adriana's Daily Checklist](AdrianasChecklist)
+[Cleaner's Daily Checklist](CleanersChecklist)
+[Coordinator's Daily Checklist](CoordinatorsChecklist)
 
 # Airbnb Tasks
 
