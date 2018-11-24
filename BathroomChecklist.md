@@ -1,6 +1,7 @@
 Bathroom Cleaning Checklist
 ===========================
 
+The below is meant to take one hour, I'll update it once I've run through it once.
 Supplies are in the cabinet under the sink, or in the kitchens near the trash cans.
 
 * Scrub bathtub, toilet, and sink with scrub powder and scrub brush. Rinse as much as you can by running the water.
