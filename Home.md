@@ -14,10 +14,10 @@ Soon to come.
 
 In NYC, the project will go on a temporary but indefinite hiatus on March 31st, 2019, while Paul continues to connect with intentional living communities in the area and heal from lyme disease. Here are some communities that currently inspire us and where we will be applying to live and work.
 
-* (Ganas)[http://www.ganas.org/]
-* (Deer Creek Collective)[https://www.deercreekcollective.com/]
-* (Smiling Hogshead Ranch)[http://www.smilinghogsheadranch.org]
-* (Cotyledon)[https://communelifeblog.wordpress.com/category/cotyledon/]
+* [Ganas](http://www.ganas.org/)
+* [Deer Creek Collective](https://www.deercreekcollective.com/)
+* [Smiling Hogshead Ranch](http://www.smilinghogsheadranch.org)
+* [Cotyledon](https://communelifeblog.wordpress.com/category/cotyledon/)
 
 Here are some meetups that we like and a good place to meet other folks interested in communal living
 
