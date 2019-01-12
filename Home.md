@@ -19,6 +19,10 @@ In NYC, the project will go on a temporary but indefinite hiatus on March 31st, 
 * (Smiling Hogshead Ranch)[http://www.smilinghogsheadranch.org]
 * (Cotyledon)[https://communelifeblog.wordpress.com/category/cotyledon/]
 
+Here are some meetups that we like and a good place to meet other folks interested in communal living
+
+* [Communes and Communities](https://www.meetup.com/Communes-and-Communities)
+
 ## Wiki
 
 This wiki will document how to operate an Arcology, including details specific to either the Detroit or NYC location, to aid in others starting their own living communities or taking over a location that has been "terraformed" for community living,
