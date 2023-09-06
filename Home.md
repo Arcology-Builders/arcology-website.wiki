@@ -8,7 +8,7 @@ Arcology is a project to develop a sustainable, autonomous, community home in Ne
 
 ## Detroit Goals and Vision
 
-Soon to come.
+An open source, affordable, and sustainable home renovation design to bring abandoned Detroit homes back to life as part of the community.
 
 ## NYC Goals and Vision
 
